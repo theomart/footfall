@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Footfall — Support / Assistance</title>
+<meta name="description" content="Footfall support: answers on step count mismatches, Health permissions, the Lock Screen widget, restoring Footfall Plus, and contact.">
+<style>
+:root {
+  --bg: #FBF8F3;
+  --surface: #FFFFFF;
+  --ink: #18150F;
+  --muted: #6A6156;
+  --accent: #C96F4A;
+  --gold: #E9B824;
+  --border: rgba(24, 21, 15, 0.12);
+  --radius: 20px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #100E0C;
+    --surface: #1B1712;
+    --ink: #F6F1E8;
+    --muted: #A89E8C;
+    --accent: #D98058;
+    --gold: #E9B824;
+    --border: rgba(246, 241, 232, 0.14);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+a { color: var(--accent); }
+.wrap { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+header.site { border-bottom: 1px solid var(--border); }
+header.site .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding-top: 20px; padding-bottom: 20px;
+}
+.brand { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px; }
+nav.pages a { color: var(--muted); text-decoration: none; font-size: 0.92rem; padding: 8px 12px; border-radius: 12px; }
+nav.pages a:hover, nav.pages a[aria-current="page"] { background: var(--border); color: var(--ink); }
+main { padding: 48px 0 64px; }
+.measure { max-width: 68ch; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; letter-spacing: -0.01em; }
+.lede { color: var(--muted); margin: 0 0 24px; }
+h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+p { margin: 0 0 14px; color: var(--ink); }
+.lang-switch { display: flex; gap: 8px; margin: 4px 0 32px; }
+.lang-switch a { text-decoration: none; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; font-size: 0.85rem; }
+.lang-switch a:hover { color: var(--ink); border-color: var(--accent); }
+section.lang { padding-top: 32px; border-top: 1px solid var(--border); }
+section.lang:first-of-type { padding-top: 0; border-top: none; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 26px; }
+dl.faq { margin: 0; }
+dl.faq dt { font-weight: 600; margin-top: 22px; }
+dl.faq dt:first-child { margin-top: 0; }
+dl.faq dd { margin: 6px 0 0; color: var(--muted); }
+.contact { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border); }
+footer.site { border-top: 1px solid var(--border); padding: 32px 0 48px; color: var(--muted); font-size: 0.9rem; }
+footer.site .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; }
+footer.site nav a { color: var(--muted); text-decoration: none; margin-right: 14px; }
+footer.site nav a:hover { color: var(--accent); }
+@media (max-width: 640px) {
+  h1 { font-size: 1.5rem; }
+  main { padding: 32px 0 48px; }
+  .card { padding: 20px; }
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Footfall</a>
+    <nav class="pages">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>Support / Assistance</h1>
+    <p class="lede measure">Most questions are answered below. If not, write to <a href="mailto:footfall@theomart.dev">footfall@theomart.dev</a>.</p>
+    <div class="lang-switch">
+      <a href="#en">EN</a>
+      <a href="#fr">FR</a>
+    </div>
+
+    <section class="lang" id="en" lang="en">
+      <div class="card measure">
+        <h2>FAQ</h2>
+        <dl class="faq">
+          <dt>Why do my steps in Footfall differ from my Apple Watch?</dt>
+          <dd>They shouldn't. Footfall reads the exact same deduplicated step count that Apple Health shows you — the same source your Watch, iPhone, and any other health app write into. If a number still looks off for the same day, pull down on Footfall's Today screen to refresh, and check that Footfall has full access to Steps in Settings &gt; Health &gt; Data Access &amp; Devices &gt; Footfall.</dd>
+
+          <dt>Why is my screen empty, showing no data?</dt>
+          <dd>Footfall needs your permission to read Steps (and, if you use them, Distance and Floors) from Apple Health. Open Settings &gt; Health &gt; Data Access &amp; Devices &gt; Footfall and turn those categories on. If you tapped "Don't Allow" the first time you opened Footfall, this is the only way to fix it — the app cannot ask again on its own.</dd>
+
+          <dt>How do I add the Lock Screen widget?</dt>
+          <dd>Long-press your Lock Screen, tap Customize, choose the Lock Screen, tap the widget area below the clock, and look for Footfall in the widget list. Add it, then tap Done.</dd>
+
+          <dt>I got a new iPhone — how do I get Footfall Plus back?</dt>
+          <dd>Install Footfall from the App Store on the new phone, open Settings inside the app, and tap Restore Purchases. Apple reattaches Footfall Plus to your Apple ID at no extra charge.</dd>
+
+          <dt>Is there a subscription?</dt>
+          <dd>No. Footfall Plus is a one-time purchase. There is no subscription, ever, for any feature.</dd>
+
+          <dt>Does my data go anywhere?</dt>
+          <dd>No. Footfall makes no network requests at all. Everything stays on your iPhone. See the <a href="privacy.html">Privacy Policy</a> for details.</dd>
+
+          <dt>A step count or permission looks wrong — what do I check first?</dt>
+          <dd>Open the Health app itself and check the same day and metric there. Footfall mirrors Health exactly, so if Health also looks off, the discrepancy is in how a specific data source (a case, a watch, a manual entry) reports into Health, not in Footfall.</dd>
+        </dl>
+        <div class="contact">
+          <p>Still stuck? <a href="mailto:footfall@theomart.dev">footfall@theomart.dev</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lang" id="fr" lang="fr">
+      <div class="card measure">
+        <h2>Questions fréquentes</h2>
+        <dl class="faq">
+          <dt>Pourquoi mes pas dans Footfall sont différents de ceux de ma Watch ?</dt>
+          <dd>Ils ne devraient pas l'être. Footfall lit exactement le même nombre de pas dédupliqué qu'Apple Santé affiche — la même source dans laquelle votre Watch, votre iPhone et toute autre application santé écrivent. Si un chiffre semble toujours faux pour le même jour, tirez vers le bas sur l'écran du jour dans Footfall pour rafraîchir, et vérifiez que Footfall a bien accès aux pas dans Réglages &gt; Santé &gt; Accès aux données et appareils &gt; Footfall.</dd>
+
+          <dt>Pourquoi mon écran est-il vide, sans aucune donnée ?</dt>
+          <dd>Footfall a besoin de votre autorisation pour lire les pas (et, si vous les utilisez, la distance et les étages) depuis Apple Santé. Ouvrez Réglages &gt; Santé &gt; Accès aux données et appareils &gt; Footfall et activez ces catégories. Si vous avez appuyé sur « Ne pas autoriser » la première fois que vous avez ouvert Footfall, c'est le seul moyen de corriger ça — l'application ne peut pas redemander elle-même.</dd>
+
+          <dt>Comment ajouter le widget sur l'écran verrouillé ?</dt>
+          <dd>Appuyez longuement sur votre écran verrouillé, appuyez sur Personnaliser, choisissez l'écran verrouillé, appuyez sur la zone de widget sous l'horloge, et cherchez Footfall dans la liste. Ajoutez-le, puis appuyez sur OK.</dd>
+
+          <dt>J'ai changé d'iPhone, comment récupérer Footfall Plus ?</dt>
+          <dd>Installez Footfall depuis l'App Store sur le nouvel iPhone, ouvrez les réglages dans l'application, et appuyez sur Restaurer les achats. Apple rattache Footfall Plus à votre identifiant Apple sans frais supplémentaires.</dd>
+
+          <dt>Y a-t-il un abonnement ?</dt>
+          <dd>Non. Footfall Plus est un achat unique. Il n'y a jamais d'abonnement, pour aucune fonctionnalité.</dd>
+
+          <dt>Mes données partent-elles quelque part ?</dt>
+          <dd>Non. Footfall n'effectue aucune requête réseau. Tout reste sur votre iPhone. Voir la <a href="privacy.html">politique de confidentialité</a> pour le détail.</dd>
+
+          <dt>Un nombre de pas ou une autorisation semble faux, que vérifier en premier ?</dt>
+          <dd>Ouvrez l'application Santé elle-même et vérifiez le même jour et la même donnée. Footfall reflète exactement Santé, donc si Santé affiche aussi un chiffre étrange, l'écart vient de la façon dont une source précise (un étui, une montre, une saisie manuelle) écrit dans Santé, pas de Footfall.</dd>
+        </dl>
+        <div class="contact">
+          <p>Toujours bloqué ? <a href="mailto:footfall@theomart.dev">footfall@theomart.dev</a></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+    <span>&copy; 2026 Footfall. Contact: footfall@theomart.dev</span>
+  </div>
+</footer>
+</body>
+</html>
